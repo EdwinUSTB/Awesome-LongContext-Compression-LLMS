@@ -34,9 +34,9 @@ Short-term memory refers to compute-active context: prompt tokens, hidden states
 | LLMLingua | [LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models](https://arxiv.org/abs/2310.05736) | EMNLP 2023 | [microsoft/LLMLingua](https://github.com/microsoft/LLMLingua) | Official |
 | LongLLMLingua | [LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression](https://arxiv.org/abs/2310.06839) | ACL 2024 | [microsoft/LLMLingua](https://github.com/microsoft/LLMLingua) | Official |
 | Selective Context | [Compressing Context to Enhance Inference Efficiency of Large Language Models](https://arxiv.org/abs/2310.06201) | EMNLP 2023 | [liyucheng09/Selective_Context](https://github.com/liyucheng09/Selective_Context) | Official |
-| Gist Tokens | [Learning to Compress Prompts with Gist Tokens](https://arxiv.org/abs/2304.08467) | ICLR 2024 | [jayelm/gisting](https://github.com/jayelm/gisting) | Official |
+| Gist Tokens | [Learning to Compress Prompts with Gist Tokens](https://arxiv.org/abs/2304.08467) | NeurIPS 2023 | [jayelm/gisting](https://github.com/jayelm/gisting) | Official |
 | AutoCompressors | [Adapting Language Models to Compress Contexts](https://arxiv.org/abs/2305.14788) | EMNLP 2023 | [princeton-nlp/AutoCompressors](https://github.com/princeton-nlp/AutoCompressors) | Official |
-| Activation Beacon | [Long Context Compression with Activation Beacon](https://arxiv.org/abs/2401.03462) | ACL 2024 | [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding) | Official |
+| Activation Beacon | [Long Context Compression with Activation Beacon](https://arxiv.org/abs/2401.03462) | ICLR 2025 | [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding) | Official |
 | Infini-attention | [Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention](https://arxiv.org/abs/2404.07143) | arXiv 2024 | [a-r-r-o-w/infini-attention](https://github.com/a-r-r-o-w/infini-attention) | Unofficial |
 
 ### KV Cache Compression and Eviction
