@@ -1,4 +1,4 @@
-# 👀Awesome Long-Context Memory Compression👀
+# 👀Awesome Long Context  Compression LLMS👀
 
 “Attention is Expensive, Storage is Cheap, Selection is Hard”: A Survey of Memory Mechanisms for Long-Context Compression in LLMs
 
