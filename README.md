@@ -38,6 +38,7 @@ Short-term memory refers to compute-active context: prompt tokens, hidden states
 | AutoCompressors | [Adapting Language Models to Compress Contexts](https://arxiv.org/abs/2305.14788) | EMNLP 2023 | [princeton-nlp/AutoCompressors](https://github.com/princeton-nlp/AutoCompressors) | Official |
 | Activation Beacon | [Long Context Compression with Activation Beacon](https://arxiv.org/abs/2401.03462) | ICLR 2025 | [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding) | Official |
 | Infini-attention | [Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention](https://arxiv.org/abs/2404.07143) | arXiv 2024 | [a-r-r-o-w/infini-attention](https://github.com/a-r-r-o-w/infini-attention) | Unofficial |
+| Knowing When to Stop | [Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals](https://arxiv.org/abs/2502.01025) | NeurIPS 2025 | [ruoyuxie/when-to-stop](https://github.com/ruoyuxie/when-to-stop) | Official |
 
 ### KV Cache Compression and Eviction
 
